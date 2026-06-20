@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/Emir/vscode-workspace/football-game/shared \\\\ *)",
+      "Bash(npm install *)",
+      "Bash(npm approve-scripts *)",
+      "Bash(npm run *)",
+      "Bash(timeout 5 npx ts-node src/index.ts)",
+      "Bash(node dist/server/src/index.js)",
+      "Bash(curl -s http://localhost:3001/health)",
+      "Bash(kill %1)",
+      "Bash(npx vite *)",
+      "Bash(xargs kill -9)"
+    ],
+    "additionalDirectories": [
+      "/Users/Emir/vscode-workspace/football-game"
+    ]
+  }
+}

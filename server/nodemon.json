@@ -1,0 +1,7 @@
+{
+  "watch": ["src", "../shared"],
+  "ext": "ts,json",
+  "exec": "ts-node src/index.ts",
+  "delay": 500,
+  "exitcrash": true
+}
